@@ -1,0 +1,63 @@
+[
+  {
+    "id": "prop-1",
+    "name": "Villa Blue",
+    "location": "Mykonos",
+    "pricePerNight": 420,
+    "maxGuests": 6,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "amenities": [
+      "Pool",
+      "Sea View",
+      "WiFi",
+      "Parking"
+    ],
+    "imageUrl": "",
+    "description": "A bright Cycladic villa with panoramic sea views and a private pool."
+  },
+  {
+    "id": "prop-2",
+    "name": "Santorini Sunset Room",
+    "location": "Santorini",
+    "pricePerNight": 260,
+    "maxGuests": 2,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "amenities": [
+      "Caldera View",
+      "WiFi",
+      "Breakfast"
+    ],
+    "imageUrl": "",
+    "description": "Romantic suite carved into the cliffs with sunset terrace access."
+  },
+  {
+    "id": "prop-3",
+    "name": "Athens Riviera Apartment",
+    "location": "Athens",
+    "pricePerNight": 180,
+    "maxGuests": 4,
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "amenities": [
+      "Balcony",
+      "WiFi",
+      "Air Conditioning"
+    ],
+    "imageUrl": "",
+    "description": "Modern seaside apartment close to the marina and city center."
+  },
+  {
+    "id": "aeaada87-e32b-4865-adcc-84302f60549c",
+    "name": "Basilis Negros",
+    "location": "Athens",
+    "pricePerNight": 500,
+    "maxGuests": 12,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "amenities": [],
+    "imageUrl": "",
+    "description": ""
+  }
+]

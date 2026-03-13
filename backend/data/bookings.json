@@ -1,0 +1,29 @@
+[
+  {
+    "id": "book-1",
+    "guestName": "Eleni Markou",
+    "email": "eleni@example.com",
+    "propertyId": "prop-1",
+    "checkIn": "2026-05-12",
+    "checkOut": "2026-05-16",
+    "status": "Pending"
+  },
+  {
+    "id": "book-2",
+    "guestName": "Nikos Petrou",
+    "email": "nikos@example.com",
+    "propertyId": "prop-3",
+    "checkIn": "2026-06-03",
+    "checkOut": "2026-06-07",
+    "status": "Pending"
+  },
+  {
+    "id": "fe1f4fff-6147-4e54-a7e4-844f38ca1b40",
+    "guestName": "Sotiris",
+    "email": "sotos@gmai.com",
+    "propertyId": "prop-1",
+    "checkIn": "2026-04-11",
+    "checkOut": "2026-03-27",
+    "status": "Pending"
+  }
+]
